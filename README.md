@@ -1,40 +1,89 @@
-<h1 align="center">Hi 👋, I'm Niladri Chakraborty</h1>
-<h3 align="center">A Computer Science Student form India</h3>
+<!-- GitHub Profile README for https://github.com/n1-3c -->
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=n1-3c&label=Profile%20views&color=0e75b6&amp;style=flat" alt="n1-3c" /> </p>
+<h1 align="center">Hey there, I'm Niladri Chakraborty 👋</h1>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=n1-3c" alt="n1-3c" /></a> </p>
-
-<p align="left"> <a href="https://x.com/niladri_c_" target="blank"><img src="https://img.shields.io/twitter/follow/niladri_c_?logo=twitter&amp;style=for-the-badge" alt="_n13c_" /></a> </p>
-
-- 🔭 I’m currently working on [Crypnosys](https://github.com/im-nc/Crypnosys)
-
-- 🌱 I’m currently learning **Web Development, Machine Learning**
-
-- 📫 How to reach me **neelchakra3210@gmail.com**
-
-- 📄 Know about my experiences [https://drive.google.com/file/d/1NeZcXXVVpzVWkDnyMQyjUcw37piShlaQ/view?usp=sharing](https://drive.google.com/file/d/1NeZcXXVVpzVWkDnyMQyjUcw37piShlaQ/view?usp=sharing)
-
-- ⚡ Fun fact: **In the universal aspect, wood is costlier than diamond.**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/_n13c_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="_n13c_" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/n13c" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="n13c" height="30" width="40" /></a>
-<a href="https://instagram.com/_n13c_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="_n13c_" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/nc" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="nc" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/n13c" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="n13c" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/neeel13" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="neeel13" height="30" width="40" /></a>
-<a href="https://codeforces.com/profile/imnc" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="imnc" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/n13c" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="n13c" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/imnc" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="imnc" height="30" width="40" /></a>
+<p align="center">
+  <strong>Systems Engineer @ TCS</strong> · B.Tech in Computer Science (IEM Kolkata, 2025)
+  <br />
+  <strong>Python · Backend Engineering · AI/ML</strong>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/n13c/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+  <a href="mailto:neelchakra3210@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email" /></a>
+  <a href="https://drive.google.com/file/d/1NeZcXXVVpzVWkDnyMQyjUcw37piShlaQ/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-View-334155?style=for-the-badge&logo=readthedocs&logoColor=white" alt="View resume" /></a>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=n1-3c&show_icons=true&locale=en&layout=compact" alt="n1-3c" /></p>
+<p align="center"><em>Curious about how software works. Motivated to build systems that solve real problems.</em></p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=n1-3c&show_icons=true&locale=en" alt="n1-3c" /></p>
+---
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=n1-3c&" alt="n1-3c" /></p>
+### 👨‍💻 A little about me
+
+I'm a **Systems Engineer at Tata Consultancy Services** and a **Computer Science graduate from IEM Kolkata**. My interests sit at the intersection of **software engineering, problem-solving, and applied AI**.
+
+I enjoy taking an idea from its first lines of code to a working application—whether that's a data-driven project, a backend service, or a practical automation. I'm currently strengthening my **Python engineering** skills and exploring **LLMs, retrieval-augmented generation (RAG), and AI agents**.
+
+- 🧠 **I enjoy:** Algorithms, debugging, clean code, and learning how systems fit together.
+- 🛠️ **I'm building toward:** Reliable Python backends and useful AI-powered applications.
+- 📍 **Based in:** Kolkata, India.
+
+### 🧰 Technologies & tools
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+
+**Development & databases**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+**Data & ML exposure**
+
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-1F6477?style=flat-square)
+
+> **Currently learning:** Advanced Python · FastAPI · Deep Learning · LLM Applications · RAG & Agent Workflows
+
+### 🚀 Featured repositories
+
+| Project | What it demonstrates | Stack |
+|:--|:--|:--|
+| **[Crypnosys](https://github.com/n1-3c/Crypnosys)** | Financial asset trend prediction exploration; **forked project** | Python, Jupyter, XGBoost |
+| **[WebEasy — CodePen Clone](https://github.com/n1-3c/webeasy-codepen-clone)** | A browser-based coding playground inspired by CodePen | React, JavaScript |
+| **[CODSOFT Python Projects](https://github.com/n1-3c/CODSOFT)** | Collection of programming exercises from a Python internship | Python |
+
+**Other projects I've worked on:**
+
+- **StockEasy:** A medicine inventory management application using Java, JDBC, and MySQL.
+- **AgroNet:** Plant disease classification research using deep-learning architectures.
+
+*Repository links for these academic projects are not included here yet.*
+
+### 🧩 Problem-solving
+
+I enjoy competitive programming and working through data structures and algorithms problems, with **800+ LeetCode problems solved**.
+
+<p>
+  <a href="https://leetcode.com/n13c/"><img src="https://img.shields.io/badge/LeetCode-Practice-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="https://www.codechef.com/users/n13c"><img src="https://img.shields.io/badge/CodeChef-Profile-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" /></a>
+  <a href="https://codeforces.com/profile/imnc"><img src="https://img.shields.io/badge/Codeforces-Profile-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
+</p>
+
+### 🤝 Let's connect
+
+I'm interested in conversations and collaborations around **Python, backend systems, practical ML, and AI engineering**.
+
+**[LinkedIn](https://www.linkedin.com/in/n13c/)** · **[Email](mailto:neelchakra3210@gmail.com)** · **[GitHub repositories](https://github.com/n1-3c?tab=repositories)**
+
+<p align="center"><sub>Thanks for visiting — feel free to explore the projects and reach out.</sub></p>

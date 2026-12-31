@@ -9,6 +9,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/n13c/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
   <a href="mailto:neelchakra3210@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email" /></a>
+  <a href="https://n1-3c.github.io/arcade/"><img src="https://img.shields.io/badge/%F0%9F%8E%AE_Arcade-Play-19C37D?style=for-the-badge" alt="Play my arcade" /></a>
 </p>
 
 <p align="center"><em>Curious about how software works. Motivated to build systems that solve real problems.</em></p>
@@ -60,6 +61,10 @@ The best part of programming is taking an idea from its first lines of code to s
 | **[Crypnosys](https://github.com/n1-3c/Crypnosys)** | Asset price trend explorer; **forked project**, with my commits to the app, styling and XGBoost notebook | Python, Streamlit, XGBoost |
 | **[WebEasy — CodePen Clone](https://github.com/n1-3c/webeasy-codepen-clone)** | Browser coding playground; built by following a Web Dev Simplified tutorial | React, JavaScript |
 | **[CODSOFT Python Projects](https://github.com/n1-3c/CODSOFT)** | To-do list, contact book and calculator from a virtual internship | Python, Tkinter |
+
+### 🎮 Take a break
+
+Snake, 2048, Memory match, Whack-a-bug and Tic-Tac-Toe, just for fun: **[play the arcade](https://n1-3c.github.io/arcade/)**
 
 ### 🧩 Problem-solving
 
